@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TVK வேளச்சேரி - Tamilaga Vettri Kazhagam Velachery</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700;900&family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#c0392b;--red-dark:#922b21;--red-deeper:#7b241c;
+  --red-light:#fdf2f1;--red-mid:#e74c3c;
+  --gold:#d4a017;--gold-light:#fdf6e3;--gold-bright:#f1c40f;
+  --green:#1e8449;--green-light:#eafaf1;
+  --dark:#12100e;--dark2:#1e1b18;
+  --off-white:#faf8f5;--border:#e8ddd5;
+  --gray:#7f8c8d;--light-gray:#f0ede9;
+  --text:#2c2c2c;--text2:#555;
+  --whatsapp:#25d366;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans','Noto Sans Tamil',sans-serif;background:var(--off-white);color:var(--text);overflow-x:hidden}
+
+/* TOPBAR */
+.topbar{background:var(--dark);color:#ccc;padding:6px 24px;display:flex;align-items:center;justify-content:space-between;font-size:11.5px;letter-spacing:.3px}
+.topbar a{color:var(--gold-bright);text-decoration:none;font-weight:600}
+
+/* --- Added Styles for Header Images & Responsiveness --- */
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .logo-badge {
+    padding: 0;
+
+    overflow: hidden; /* Keeps the flag image perfectly circular */
+  }
+  .logo-badge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Container for the 3 leader images */
+  .header-leaders {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex: 1 1 250px; /* Takes up middle space, wraps if too tight */
+  }
+  
+  .leader-pic {
+    border-radius: 50%;
+    object-fit: cover;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+  }
+  .leader-pic:hover {
+    transform: scale(1.08);
+  }
+  .leader-main {
+    width: 130px;
+    height: 130px;
+    border: 3px solid #fff;
+    z-index: 2;
+  }
+  .leader-sub {
+    width: 110px;
+    height: 110px;
+    border: 2px solid var(--gold-bright);
+  }
+
+  /* Mobile Responsiveness */
+  @media(max-width: 768px) {
+    .header-leaders {
+      order: 3; /* Pushes the images to a new row below the title on small screens */
+      width: 100%;
+      margin-top: 8px;
+      padding-bottom: 8px;
+    }
+  }
+
+/* HEADER */
+header{background:linear-gradient(160deg,var(--red-deeper) 0%,var(--red) 45%,var(--red-dark) 100%);color:#fff;position:relative;overflow:hidden}
+header::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.header-inner{position:relative;padding:20px 24px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:16px}
+.logo-badge{width:110px;height:110px;background:#fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid var(--gold-bright);box-shadow:0 0 0 6px rgba(255,255,255,.12)}
+.logo-badge .tvk-text{font-family:'Playfair Display',serif;font-size:18px;font-weight:900;color:var(--red-dark);line-height:1}
+.logo-badge .sub{font-size:7.5px;color:var(--red);font-weight:700;letter-spacing:.5px;margin-top:1px}
+.brand-text h1{font-family:'Noto Sans Tamil',sans-serif;font-size:22px;font-weight:900;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.brand-text .en-title{font-family:'DM Sans',sans-serif;font-size:12px;opacity:.8;letter-spacing:.5px;margin-top:2px}
+.brand-text .loc{display:inline-block;background:var(--gold);color:var(--dark);font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;margin-top:4px;letter-spacing:.3px}
+.header-actions{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.wa-btn{display:flex;align-items:center;gap:6px;background:var(--whatsapp);color:#fff;padding:8px 16px;border-radius:25px;text-decoration:none;font-size:13px;font-weight:600;box-shadow:0 4px 15px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(37,211,102,.5)}
+.wa-icon{width:18px;height:18px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.lang-toggle{display:flex;gap:4px}
+.lang-btn{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:4px 10px;border-radius:15px;cursor:pointer;font-size:11px;font-weight:600;transition:background .2s}
+.lang-btn.active{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+
+/* NAV */
+nav{background:var(--dark2);padding:0 24px;display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.nav-btn{background:none;border:none;color:rgba(255,255,255,.7);padding:14px 18px;cursor:pointer;font-size:13px;font-weight:500;font-family:'DM Sans',sans-serif;white-space:nowrap;border-bottom:3px solid transparent;transition:all .2s;position:relative}
+.nav-btn.active,.nav-btn:hover{color:#fff;border-bottom-color:var(--red-mid)}
+.nav-btn .badge{background:var(--red-mid);color:#fff;font-size:10px;padding:1px 5px;border-radius:8px;margin-left:4px;vertical-align:middle}
+
+/* STATS STRIP */
+.stats-strip{background:var(--dark);padding:12px 24px;display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+.stats-strip::-webkit-scrollbar{display:none}
+.stat-item{min-width:140px;padding:8px 20px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--gold-bright)}
+.stat-lbl{font-size:10px;color:rgba(255,255,255,.5);margin-top:2px;letter-spacing:.3px}
+
+/* MAIN CONTENT */
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+.page{display:none}
+.page.active{display:block}
+
+/* SECTION TITLES */
+.sec-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.sec-dot{width:5px;height:36px;background:var(--red);border-radius:3px;flex-shrink:0}
+.sec-header h2{font-family:'Noto Sans Tamil',sans-serif;font-size:18px;font-weight:700;color:var(--dark)}
+.sec-header .en-sub{font-size:12px;color:var(--gray);font-family:'DM Sans',sans-serif}
+
+/* NEWS GRID */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.news-card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--border);transition:box-shadow .25s,transform .25s;cursor:pointer}
+.news-card:hover{box-shadow:0 8px 30px rgba(0,0,0,.1);transform:translateY(-3px)}
+.news-img{height:160px;background:linear-gradient(135deg,var(--red-light),#fff);display:flex;align-items:center;justify-content:center;font-size:48px;position:relative}
+.news-tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:10px;padding:3px 8px;border-radius:12px;font-weight:600}
+.news-body{padding:14px}
+.news-body h3{font-family:'Noto Sans Tamil',sans-serif;font-size:14px;font-weight:700;line-height:1.5;margin-bottom:6px;color:var(--dark)}
+.news-body .en-title{font-size:12px;color:var(--gray);margin-bottom:8px;font-style:italic}
+.news-meta{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--gray)}
+.news-date{display:flex;align-items:center;gap:4px}
+
+/* COMPLAINTS */
+.complaint-form-card{background:#fff;border-radius:14px;border:1px solid var(--border);padding:24px;margin-bottom:24px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:12px;font-weight:600;color:var(--dark);font-family:'Noto Sans Tamil',sans-serif}
+.field input,.field select,.field textarea{padding:10px 14px;border:1.5px solid var(--border);border-radius:8px;font-family:'DM Sans','Noto Sans Tamil',sans-serif;font-size:13px;color:var(--text);background:#fafafa;transition:border .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--red);background:#fff}
+.field textarea{resize:vertical;min-height:90px}
+.upload-zone{border:2px dashed var(--border);border-radius:10px;padding:24px;text-align:center;cursor:pointer;transition:all .2s;background:#fafafa}
+.upload-zone:hover,.upload-zone.dragover{border-color:var(--red);background:var(--red-light)}
+.upload-zone .up-icon{font-size:32px;margin-bottom:8px}
+.upload-zone p{font-size:13px;color:var(--gray);font-family:'Noto Sans Tamil',sans-serif}
+.upload-zone .en{font-size:11px;margin-top:3px}
+.file-list{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.file-chip{background:var(--red-light);border:1px solid #f5c6c2;color:var(--red-dark);font-size:11px;padding:4px 10px;border-radius:15px;display:flex;align-items:center;gap:6px}
+.file-chip button{background:none;border:none;cursor:pointer;color:var(--red-dark);font-size:14px;line-height:1;padding:0}
+.submit-btn{width:100%;padding:13px;background:linear-gradient(135deg,var(--red),var(--red-mid));color:#fff;border:none;border-radius:10px;font-family:'Noto Sans Tamil','DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;margin-top:4px;transition:opacity .2s,transform .2s;letter-spacing:.3px}
+.submit-btn:hover{opacity:.92;transform:translateY(-1px)}
+.success-msg{display:none;background:var(--green-light);border:1px solid #a9dfbf;color:var(--green);padding:12px 16px;border-radius:10px;font-family:'Noto Sans Tamil',sans-serif;font-size:13px;margin-top:12px;text-align:center}
+
+/* COMPLAINTS LIST */
+.complaints-list{display:flex;flex-direction:column;gap:12px}
+.complaint-item{background:#fff;border-radius:12px;border:1px solid var(--border);overflow:hidden;transition:box-shadow .2s}
+.complaint-item:hover{box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.ci-header{padding:14px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;cursor:pointer}
+.ci-left{display:flex;gap:12px;flex:1;min-width:0}
+.ci-avatar{width:40px;height:40px;border-radius:50%;background:var(--red-light);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;border:2px solid #f5c6c2}
+.ci-info{min-width:0}
+.ci-title{font-family:'Noto Sans Tamil',sans-serif;font-size:13px;font-weight:700;color:var(--dark);margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ci-meta{font-size:11px;color:var(--gray);display:flex;gap:8px;flex-wrap:wrap}
+.ci-meta span{display:flex;align-items:center;gap:3px}
+.status-badge{padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap;font-family:'DM Sans',sans-serif}
+.status-pending{background:#fef9e7;color:#d4ac0d;border:1px solid #f7dc6f}
+.status-inprogress{background:#eaf4fb;color:#1a5276;border:1px solid #85c1e9}
+.status-resolved{background:var(--green-light);color:var(--green);border:1px solid #a9dfbf}
+.ci-body{padding:0 16px 14px;border-top:1px solid var(--border);display:none}
+.ci-body.open{display:block;padding-top:12px}
+.ci-desc{font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:12px;font-family:'Noto Sans Tamil',sans-serif}
+.attachments{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.att-chip{background:var(--light-gray);border:1px solid var(--border);color:var(--text2);font-size:11px;padding:4px 10px;border-radius:8px;display:flex;align-items:center;gap:4px}
+.member-actions{background:var(--gold-light);border:1px solid #f0d870;border-radius:8px;padding:12px}
+.member-actions h4{font-size:12px;font-weight:700;color:var(--dark);margin-bottom:8px;font-family:'Noto Sans Tamil',sans-serif}
+.action-row{display:flex;gap:8px;flex-wrap:wrap}
+.act-btn{padding:7px 14px;border:none;border-radius:7px;font-size:12px;font-weight:600;cursor:pointer;transition:opacity .2s;font-family:'DM Sans',sans-serif}
+.act-btn:hover{opacity:.85}
+.act-resolve{background:var(--green);color:#fff}
+.act-progress{background:var(--blue,#2980b9);color:#fff}
+.act-note-input{flex:1;min-width:180px;padding:7px 10px;border:1.5px solid var(--border);border-radius:7px;font-size:12px;font-family:'DM Sans',sans-serif}
+.act-note-input:focus{outline:none;border-color:var(--gold)}
+.resolution-note{background:var(--green-light);border-left:3px solid var(--green);padding:8px 12px;font-size:12px;color:var(--green);border-radius:0 6px 6px 0;margin-top:8px;font-family:'Noto Sans Tamil',sans-serif}
+
+/* REVIEWS */
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-bottom:24px}
+.review-card{background:#fff;border-radius:12px;border:1px solid var(--border);padding:16px}
+.rv-header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.rv-avatar{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex-shrink:0}
+.rv-name{font-weight:700;font-size:13px;color:var(--dark)}
+.rv-date{font-size:11px;color:var(--gray)}
+.stars{display:flex;gap:2px;margin-bottom:6px}
+.star{color:#ccc;font-size:14px}
+.star.filled{color:var(--gold-bright)}
+.rv-text{font-size:13px;color:var(--text2);line-height:1.6;font-family:'Noto Sans Tamil',sans-serif}
+.review-form{background:#fff;border-radius:12px;border:1px solid var(--border);padding:20px}
+.star-select{display:flex;gap:6px;margin-bottom:4px}
+.star-select span{font-size:24px;cursor:pointer;color:#ccc;transition:color .15s}
+.star-select span.on{color:var(--gold-bright)}
+
+/* MEMBERS */
+.members-hero{background:linear-gradient(135deg,var(--red-deeper),var(--red));border-radius:16px;padding:32px 24px;text-align:center;color:#fff;margin-bottom:24px;position:relative;overflow:hidden}
+.members-hero::after{content:'';position:absolute;bottom:-30px;right:-30px;width:160px;height:160px;background:rgba(255,255,255,.05);border-radius:50%}
+.members-hero .big-num{font-family:'Playfair Display',serif;font-size:72px;font-weight:900;line-height:1;color:var(--gold-bright);text-shadow:0 4px 20px rgba(0,0,0,.3)}
+.members-hero .ta-label{font-family:'Noto Sans Tamil',sans-serif;font-size:18px;margin-top:6px;opacity:.9}
+.members-hero .en-label{font-size:13px;opacity:.6;margin-top:4px}
+.members-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:24px}
+.member-ward-card{background:#fff;border-radius:10px;border:1px solid var(--border);padding:14px;text-align:center}
+.ward-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--red);margin-bottom:2px}
+.ward-name{font-size:11px;color:var(--gray);font-family:'Noto Sans Tamil',sans-serif}
+.ward-count{font-size:13px;font-weight:600;color:var(--dark);margin-top:6px}
+.progress-bar{height:4px;background:var(--border);border-radius:2px;margin-top:8px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--red),var(--gold));border-radius:2px;transition:width 1s ease}
+.join-cta{background:var(--gold-light);border:1px solid #f0d870;border-radius:14px;padding:24px;text-align:center}
+.join-cta h3{font-family:'Noto Sans Tamil',sans-serif;font-size:16px;font-weight:700;margin-bottom:6px}
+.join-cta p{font-size:13px;color:var(--gray);margin-bottom:16px}
+.join-btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:11px 24px;border-radius:25px;text-decoration:none;font-size:14px;font-weight:700;transition:opacity .2s}
+.join-btn:hover{opacity:.88}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}
+@media(max-width:640px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{background:#fff;border-radius:12px;border:1px solid var(--border);padding:20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+.contact-icon{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:4px}
+.contact-card h3{font-family:'Noto Sans Tamil',sans-serif;font-size:14px;font-weight:700}
+.contact-card p{font-size:12px;color:var(--gray)}
+.contact-card a{display:inline-block;margin-top:8px;padding:8px 20px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:600;transition:opacity .2s}
+.contact-card a:hover{opacity:.85}
+.wa-card .contact-icon{background:#dcfce7}
+.wa-card a{background:var(--whatsapp);color:#fff}
+.phone-card .contact-icon{background:var(--blue-light,#eaf4fb)}
+.phone-card a{background:#2980b9;color:#fff}
+.email-card .contact-icon{background:#fef9e7}
+.email-card a{background:var(--gold);color:var(--dark)}
+.office-card .contact-icon{background:var(--red-light)}
+.office-card a{background:var(--red);color:#fff}
+.map-placeholder{background:#fff;border-radius:12px;border:1px solid var(--border);padding:32px;text-align:center;color:var(--gray)}
+.map-placeholder .big{font-size:48px;margin-bottom:8px}
+
+/* MEMBER LOGIN */
+.login-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(4px)}
+.login-modal.open{display:flex}
+.login-box{background:#fff;border-radius:16px;padding:32px;width:100%;max-width:360px;position:relative}
+.login-box h2{font-family:'Noto Sans Tamil',sans-serif;font-size:18px;font-weight:700;margin-bottom:4px;color:var(--dark)}
+.login-box .sub{font-size:12px;color:var(--gray);margin-bottom:20px}
+.close-modal{position:absolute;top:16px;right:16px;background:none;border:none;cursor:pointer;font-size:20px;color:var(--gray)}
+.login-err{color:var(--red);font-size:12px;margin-top:8px;display:none}
+.member-tag{display:inline-flex;align-items:center;gap:6px;background:var(--gold-light);border:1px solid var(--gold);color:var(--dark);padding:5px 12px;border-radius:20px;font-size:12px;font-weight:600;cursor:pointer}
+
+/* ADMIN PANEL hint */
+.admin-hint{background:var(--gold-light);border:1px solid #f0d870;border-radius:8px;padding:10px 14px;font-size:12px;color:#7d6608;margin-bottom:16px;font-family:'Noto Sans Tamil',sans-serif}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+
+/* TICKER */
+.ticker-wrap{background:var(--red-deeper);color:#fff;padding:7px 0;overflow:hidden;font-size:12px;white-space:nowrap}
+.ticker-inner{display:inline-block;animation:ticker 35s linear infinite}
+.ticker-inner:hover{animation-play-state:paused}
+@keyframes ticker{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+.ticker-sep{margin:0 24px;opacity:.5}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.page.active .news-card,.page.active .complaint-item,.page.active .review-card,.page.active .member-ward-card{animation:fadeUp .4s ease forwards;opacity:0}
+.page.active .news-card:nth-child(1),.page.active .complaint-item:nth-child(1),.page.active .review-card:nth-child(1),.page.active .member-ward-card:nth-child(1){animation-delay:.05s}
+.page.active .news-card:nth-child(2),.page.active .complaint-item:nth-child(2),.page.active .review-card:nth-child(2),.page.active .member-ward-card:nth-child(2){animation-delay:.1s}
+.page.active .news-card:nth-child(3),.page.active .complaint-item:nth-child(3),.page.active .review-card:nth-child(3),.page.active .member-ward-card:nth-child(3){animation-delay:.15s}
+.page.active .news-card:nth-child(4),.page.active .complaint-item:nth-child(4),.page.active .review-card:nth-child(4),.page.active .member-ward-card:nth-child(4){animation-delay:.2s}
+.page.active .news-card:nth-child(5),.page.active .complaint-item:nth-child(5){animation-delay:.25s}
+.page.active .news-card:nth-child(6),.page.active .complaint-item:nth-child(6){animation-delay:.3s}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .brand-text h1{font-size:16px}
+  .logo-badge{width:54px;height:54px}
+  .stats-strip{gap:0}
+  .stat-item{min-width:110px;padding:8px 14px}
+  .stat-num{font-size:18px}
+  .members-hero .big-num{font-size:54px}
+  .header-inner{padding:14px 14px 0}
+  main{padding:16px 12px}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <span>📍 TVK வேளச்சேரி சட்டமன்றத் தொகுதி | Velachery Assembly Constituency</span>
+  <div id="memberStatus">
+    <span onclick="openLogin()" style="cursor:pointer;color:var(--gold-bright);font-weight:600">🔐 உறுப்பினர் உள்நுழைவு | Member Login</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    
+    <div class="brand">
+      <div class="logo-badge">
+        <img src="Logo.jpeg" alt="TVK Flag" />
+      </div>
+      <div class="brand-text">
+        <h1>தமிழக வெற்றிக் கழகம்</h1>
+        <div class="en-title">Tamilaga Vettri Kazhagam</div>
+        <div class="loc">📍 வேளச்சேரி | Velachery</div>
+      </div>
+    </div>
+
+    <div class="header-leaders">
+      <img src="L1.jpeg" alt="Local Leader 1" class="leader-pic leader-sub" />
+      <img src="Thalapathy.jpg" alt="Thalapathy Vijay" class="leader-pic leader-main" />
+      <img src="L2.jpeg" alt="Local Leader 2" class="leader-pic leader-sub" />
+    </div>
+
+    <div class="header-actions">
+      <a href="https://wa.me/919876543210?text=நமக்கும் TVK வேளச்சேரி!" class="wa-btn" target="_blank">
+        <div class="wa-icon" style="font-size:11px">💬</div>
+        WhatsApp Support
+      </a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('ta')">தமிழ்</button>
+        <button class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+  </div>
+  
+  <div class="ticker-wrap" style="margin-top:14px">
+    <div class="ticker-inner">
+      🔴 வேளச்சேரி பேருந்து நிலையம் புதுப்பிக்கும் பணி தொடங்கியது <span class="ticker-sep">|</span> 🔴 TVK வேளச்சேரி உறுப்பினர் பதிவு தொடர்கிறது <span class="ticker-sep">|</span> 🔴 Velachery flyover maintenance completed <span class="ticker-sep">|</span> 🔴 TVK Ward Meeting — Ward 174, Sunday 10 AM <span class="ticker-sep">|</span> 🔴 புதிய குடிநீர் வசதி — வேளச்சேரி வடக்கு <span class="ticker-sep">|</span> 🔴 Free medical camp at Velachery park — This Saturday
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <button class="nav-btn active" onclick="showPage('news',this)" data-ta="📰 செய்திகள்" data-en="📰 News">📰 செய்திகள்</button>
+  <button class="nav-btn" onclick="showPage('complaints',this)" data-ta="📋 புகார்கள் <span class='badge' id='cBadge'>0</span>" data-en="📋 Complaints <span class='badge' id='cBadge'>0</span>">📋 புகார்கள் <span class='badge' id='cBadge'>0</span></button>
+  <button class="nav-btn" onclick="showPage('reviews',this)" data-ta="⭐ மதிப்புரைகள்" data-en="⭐ Reviews">⭐ மதிப்புரைகள்</button>
+  <button class="nav-btn" onclick="showPage('members',this)" data-ta="👥 உறுப்பினர்கள்" data-en="👥 Members">👥 உறுப்பினர்கள்</button>
+  <button class="nav-btn" onclick="showPage('contact',this)" data-ta="📞 தொடர்பு" data-en="📞 Contact">📞 தொடர்பு</button>
+</nav>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <div class="stat-num" id="totalMembers">4,217</div>
+    <div class="stat-lbl" data-ta="மொத்த உறுப்பினர்கள்" data-en="Total Members">மொத்த உறுப்பினர்கள்</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">12</div>
+    <div class="stat-lbl" data-ta="வார்டுகள்" data-en="Wards">வார்டுகள்</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" id="resolvedCount">0</div>
+    <div class="stat-lbl" data-ta="தீர்க்கப்பட்ட புகார்கள்" data-en="Resolved Complaints">தீர்க்கப்பட்ட புகார்கள்</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" id="pendingCount">0</div>
+    <div class="stat-lbl" data-ta="நிலுவையில் உள்ளவை" data-en="Pending">நிலுவையில் உள்ளவை</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">6</div>
+    <div class="stat-lbl" data-ta="கூட்டங்கள் இம்மாதம்" data-en="Meetings This Month">கூட்டங்கள் இம்மாதம்</div>
+  </div>
+</div>
+
+<main>
+
+<!-- ===== NEWS PAGE ===== -->
+<div class="page active" id="page-news">
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="வேளச்சேரி உள்ளூர் செய்திகள்" data-en="Velachery Local News">வேளச்சேரி உள்ளூர் செய்திகள்</h2>
+      <div class="en-sub">Local News & Updates</div>
+    </div>
+  </div>
+  <div class="news-grid" id="newsGrid"></div>
+</div>
+
+<!-- ===== COMPLAINTS PAGE ===== -->
+<div class="page" id="page-complaints">
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="வேளச்சேரி புகார் / கோரிக்கை தாக்கல்" data-en="Submit a Complaint / Request">வேளச்சேரி புகார் / கோரிக்கை தாக்கல்</h2>
+      <div class="en-sub">Upload Complaints & Track Resolution</div>
+    </div>
+  </div>
+
+  <!-- SUBMIT FORM -->
+  <div class="complaint-form-card">
+    <div class="form-grid">
+      <div class="field">
+        <label data-ta="உங்கள் பெயர் *" data-en="Your Name *">உங்கள் பெயர் *</label>
+        <input type="text" id="cName" placeholder="பெயர் உள்ளிடவும் / Enter name"/>
+      </div>
+      <div class="field">
+        <label data-ta="தொலைபேசி எண் *" data-en="Phone Number *">தொலைபேசி எண் *</label>
+        <input type="tel" id="cPhone" placeholder="9XXXXXXXXX"/>
+      </div>
+      <div class="field">
+        <label data-ta="வார்டு" data-en="Ward">வார்டு</label>
+        <select id="cWard">
+          <option value="">தேர்வு செய்யவும் / Select Ward</option>
+          <option>வார்டு 170 - வேளச்சேரி மேல்</option>
+          <option>வார்டு 171 - வேளச்சேரி கீழ்</option>
+          <option>வார்டு 172 - தரமணி</option>
+          <option>வார்டு 173 - பெரும்பாக்கம்</option>
+          <option>வார்டு 174 - வேளச்சேரி வடக்கு</option>
+          <option>வார்டு 175 - வேளச்சேரி தெற்கு</option>
+          <option>வார்டு 176 - கஸ்தூரிபாய் நகர்</option>
+          <option>வார்டு 177 - சோபனாபுரி</option>
+          <option>வார்டு 178 - ஒழுகலூர்</option>
+          <option>வார்டு 179 - ரமாபுரம்</option>
+          <option>வார்டு 180 - கோட்டிவாக்கம்</option>
+          <option>வார்டு 181 - பரங்கி மலை</option>
+        </select>
+      </div>
+      <div class="field">
+        <label data-ta="புகார் வகை" data-en="Complaint Category">புகார் வகை</label>
+        <select id="cCategory">
+          <option value="">வகை தேர்வு / Select Category</option>
+          <option>சாலை / Road</option>
+          <option>குடிநீர் / Water Supply</option>
+          <option>மின்சாரம் / Electricity</option>
+          <option>சாக்கடை / Sewage</option>
+          <option>கழிவு சேகரிப்பு / Garbage Collection</option>
+          <option>வெளிச்சம் / Street Light</option>
+          <option>சட்டம் & ஒழுங்கு / Law & Order</option>
+          <option>பொது இடம் / Public Space</option>
+          <option>மற்றவை / Others</option>
+        </select>
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label data-ta="புகார் விவரம் *" data-en="Complaint Details *">புகார் விவரம் *</label>
+        <textarea id="cDesc" placeholder="புகாரை விவரமாக எழுதுங்கள் / Describe your complaint in detail..."></textarea>
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label data-ta="ஆதாரங்கள் / படங்கள் இணைக்கவும்" data-en="Attach Evidence / Photos">ஆதாரங்கள் / படங்கள் இணைக்கவும்</label>
+        <div class="upload-zone" id="dropZone" onclick="document.getElementById('fileInput').click()" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event)">
+          <div class="up-icon">📎</div>
+          <p>படங்கள் அல்லது கோப்புகளை இங்கே இழுத்து விடுங்கள்</p>
+          <p class="en">Drag & drop images or click to upload</p>
+        </div>
+        <input type="file" id="fileInput" multiple accept="image/*,.pdf,.doc,.docx" style="display:none" onchange="handleFiles(this.files)"/>
+        <div class="file-list" id="fileList"></div>
+      </div>
+    </div>
+    <button class="submit-btn" onclick="submitComplaint()">
+      <span data-ta="புகாரை தாக்கல் செய்யுங்கள் →" data-en="Submit Complaint →">புகாரை தாக்கல் செய்யுங்கள் →</span>
+    </button>
+    <div class="success-msg" id="successMsg">
+      ✅ உங்கள் புகார் வெற்றிகரமாக பதிவு செய்யப்பட்டது! TVK உறுப்பினர்கள் விரைவில் தொடர்பு கொள்வார்கள்.<br>
+      <span style="font-size:11px;opacity:.7">Your complaint has been registered. TVK members will contact you soon.</span>
+    </div>
+  </div>
+
+  <!-- COMPLAINTS LIST -->
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="அனைத்து புகார்களும்" data-en="All Complaints">அனைத்து புகார்களும்</h2>
+      <div class="en-sub">View & Track All Submitted Complaints</div>
+    </div>
+  </div>
+  <div id="memberLoginHint" class="admin-hint" style="display:none">
+    🔐 TVK உறுப்பினர்களுக்கு: புகார்களை தீர்க்க மேலே உள்நுழையவும் | TVK Members: Login above to resolve complaints
+  </div>
+  <div class="complaints-list" id="complaintsList"></div>
+</div>
+
+<!-- ===== REVIEWS PAGE ===== -->
+<div class="page" id="page-reviews">
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="மதிப்புரைகள் & கருத்துகள்" data-en="Reviews & Feedback">மதிப்புரைகள் & கருத்துகள்</h2>
+      <div class="en-sub">Community Reviews & Opinions</div>
+    </div>
+  </div>
+  <div class="reviews-grid" id="reviewsGrid"></div>
+  <div class="review-form complaint-form-card">
+    <h3 style="font-family:'Noto Sans Tamil',sans-serif;font-size:15px;font-weight:700;margin-bottom:16px;color:var(--dark)" data-ta="உங்கள் கருத்தை பதிவிடுங்கள்" data-en="Share Your Review">உங்கள் கருத்தை பதிவிடுங்கள்</h3>
+    <div class="form-grid">
+      <div class="field">
+        <label data-ta="பெயர்" data-en="Name">பெயர்</label>
+        <input type="text" id="rvName" placeholder="உங்கள் பெயர் / Your name"/>
+      </div>
+      <div class="field">
+        <label data-ta="மதிப்பெண்" data-en="Rating">மதிப்பெண்</label>
+        <div class="star-select" id="starSelect">
+          <span onclick="setStars(1)">★</span>
+          <span onclick="setStars(2)">★</span>
+          <span onclick="setStars(3)">★</span>
+          <span onclick="setStars(4)">★</span>
+          <span onclick="setStars(5)">★</span>
+        </div>
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label data-ta="கருத்து" data-en="Comment">கருத்து</label>
+        <textarea id="rvText" placeholder="உங்கள் கருத்தை பதிவிடுங்கள் / Write your review..."></textarea>
+      </div>
+    </div>
+    <button class="submit-btn" onclick="submitReview()">
+      <span data-ta="கருத்து சமர்பிக்கவும் →" data-en="Submit Review →">கருத்து சமர்பிக்கவும் →</span>
+    </button>
+  </div>
+</div>
+
+<!-- ===== MEMBERS PAGE ===== -->
+<div class="page" id="page-members">
+  <div class="members-hero">
+    <div style="font-size:13px;opacity:.7;margin-bottom:4px;font-family:'Noto Sans Tamil',sans-serif">TVK வேளச்சேரி</div>
+    <div class="big-num" id="heroMembers">4,217</div>
+    <div class="ta-label">பதிவு செய்யப்பட்ட உறுப்பினர்கள்</div>
+    <div class="en-label">Registered Members — Velachery Constituency</div>
+    <div style="margin-top:16px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap">
+      <div style="text-align:center"><div style="font-size:22px;font-weight:700;color:var(--gold-bright)">12</div><div style="font-size:11px;opacity:.6;font-family:'Noto Sans Tamil',sans-serif">வார்டுகள்</div></div>
+      <div style="text-align:center"><div style="font-size:22px;font-weight:700;color:var(--gold-bright)">38</div><div style="font-size:11px;opacity:.6;font-family:'Noto Sans Tamil',sans-serif">தன்னார்வலர்கள்</div></div>
+      <div style="text-align:center"><div style="font-size:22px;font-weight:700;color:var(--gold-bright)">6</div><div style="font-size:11px;opacity:.6;font-family:'Noto Sans Tamil',sans-serif">நிர்வாகிகள்</div></div>
+    </div>
+  </div>
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="வார்டு வாரியான உறுப்பினர்கள்" data-en="Members by Ward">வார்டு வாரியான உறுப்பினர்கள்</h2>
+    </div>
+  </div>
+  <div class="members-grid" id="membersGrid"></div>
+  <div class="join-cta">
+    <h3 data-ta="TVK வேளச்சேரியில் இணையுங்கள்!" data-en="Join TVK Velachery!">TVK வேளச்சேரியில் இணையுங்கள்!</h3>
+    <p data-ta="நமது இயக்கத்தை வலுப்படுத்துங்கள். உங்கள் பங்கு முக்கியம்." data-en="Strengthen our movement. Your participation matters.">நமது இயக்கத்தை வலுப்படுத்துங்கள். உங்கள் பங்கு முக்கியம்.</p>
+    <a href="https://wa.me/919876543210?text=TVK வேளச்சேரியில் உறுப்பினராக விரும்புகிறேன்" class="join-btn" target="_blank">
+      💬 WhatsApp மூலம் இணையுங்கள் / Join via WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ===== CONTACT PAGE ===== -->
+<div class="page" id="page-contact">
+  <div class="sec-header">
+    <div class="sec-dot"></div>
+    <div>
+      <h2 data-ta="தொடர்பு கொள்ளுங்கள்" data-en="Contact Us">தொடர்பு கொள்ளுங்கள்</h2>
+      <div class="en-sub">Get in Touch with TVK Velachery</div>
+    </div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card wa-card">
+      <div class="contact-icon">💬</div>
+      <h3 data-ta="WhatsApp ஆதரவு" data-en="WhatsApp Support">WhatsApp ஆதரவு</h3>
+      <p data-ta="24/7 உதவி கிடைக்கும்" data-en="Available 24/7 for support">24/7 உதவி கிடைக்கும்</p>
+      <p style="font-size:13px;font-weight:600;color:var(--dark)">+91 98765 43210</p>
+      <a href="https://wa.me/919876543210" target="_blank" style="background:var(--whatsapp);color:#fff">WhatsApp செய்யுங்கள்</a>
+    </div>
+    <div class="contact-card phone-card">
+      <div class="contact-icon">📞</div>
+      <h3 data-ta="தொலைபேசி" data-en="Phone">தொலைபேசி</h3>
+      <p data-ta="காலை 9 மணி – இரவு 8 மணி" data-en="9 AM – 8 PM Daily">காலை 9 மணி – இரவு 8 மணி</p>
+      <p style="font-size:13px;font-weight:600;color:var(--dark)">044 – 2345 6789</p>
+      <a href="tel:04423456789" style="background:#2980b9;color:#fff">அழையுங்கள் / Call Now</a>
+    </div>
+    <div class="contact-card email-card">
+      <div class="contact-icon">📧</div>
+      <h3 data-ta="மின்னஞ்சல்" data-en="Email">மின்னஞ்சல்</h3>
+      <p data-ta="உங்கள் கருத்தை அனுப்புங்கள்" data-en="Send us your feedback">உங்கள் கருத்தை அனுப்புங்கள்</p>
+      <p style="font-size:12px;color:var(--gray)">tvk.velachery@gmail.com</p>
+      <a href="mailto:tvk.velachery@gmail.com" style="background:var(--gold);color:var(--dark)">மின்னஞ்சல் அனுப்பு</a>
+    </div>
+    <div class="contact-card office-card">
+      <div class="contact-icon">🏢</div>
+      <h3 data-ta="அலுவலக முகவரி" data-en="Office Address">அலுவலக முகவரி</h3>
+      <p style="font-family:'Noto Sans Tamil',sans-serif;font-size:12px;color:var(--text2)">TVK வேளச்சேரி கட்சி அலுவலகம்<br>வேளச்சேரி மெயின் ரோட்<br>சென்னை – 600 042</p>
+      <a href="https://maps.google.com/?q=Velachery,Chennai" target="_blank" style="background:var(--red);color:#fff">வழி காட்டு / Directions</a>
+    </div>
+  </div>
+  <div class="map-placeholder">
+    <div class="big">🗺️</div>
+    <p style="font-family:'Noto Sans Tamil',sans-serif;font-size:14px;color:var(--dark);font-weight:600">TVK வேளச்சேரி அலுவலகம்</p>
+    <p style="font-size:12px;color:var(--gray);margin-top:4px">வேளச்சேரி மெயின் ரோட், சென்னை – 600 042</p>
+    <a href="https://maps.google.com/?q=Velachery,Chennai" target="_blank" style="display:inline-block;margin-top:12px;padding:8px 20px;background:var(--red);color:#fff;border-radius:20px;text-decoration:none;font-size:13px;font-weight:600">Google Maps-ல் பார்க்க</a>
+  </div>
+</div>
+
+</main>
+
+<!-- MEMBER LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+  <div class="login-box">
+    <button class="close-modal" onclick="closeLogin()">✕</button>
+    <h2>TVK உறுப்பினர் உள்நுழைவு</h2>
+    <div class="sub">Member Login — For registered TVK members only</div>
+    <div class="field" style="margin-bottom:10px">
+      <label>உறுப்பினர் ஐடி / Member ID</label>
+      <input type="text" id="loginId" placeholder="TVK-XXXX"/>
+    </div>
+    <div class="field" style="margin-bottom:4px">
+      <label>கடவுச்சொல் / Password</label>
+      <input type="password" id="loginPass" placeholder="••••••"/>
+    </div>
+    <div class="login-err" id="loginErr">❌ தவறான ஐடி அல்லது கடவுச்சொல் / Incorrect ID or password</div>
+    <button class="submit-btn" style="margin-top:16px" onclick="doLogin()">உள்நுழையவும் / Login →</button>
+    <p style="font-size:11px;color:var(--gray);margin-top:10px;text-align:center">Demo: ID = <strong>TVK-001</strong>, Pass = <strong>tvk2024</strong></p>
+  </div>
+</div>
+
+<script>
+// ============ DATA ============
+let currentLang = 'ta';
+let isLoggedIn = false;
+let selectedStars = 0;
+let attachedFiles = [];
+
+const newsData = [
+  {emoji:'🚌',tag:'போக்குவரத்து / Transport',ta:'வேளச்சேரி பேருந்து நிலையம் நவீனமயமாக்கல் பணி தொடங்கியது',en:'Velachery bus terminus modernisation work begins',date:'May 3, 2025',views:'1.2K'},
+  {emoji:'💧',tag:'குடிநீர் / Water',ta:'வேளச்சேரி வடக்கு பகுதிக்கு புதிய குடிநீர் இணைப்பு அமைக்கப்பட்டது',en:'New water supply connection laid for North Velachery',date:'May 1, 2025',views:'980'},
+  {emoji:'🛣️',tag:'சாலை / Road',ta:'ஒழுகலூர் முதன்மை சாலை ஆறு மாதம் பழுதுபார்ப்பு முடிந்தது',en:'Ozhukaur Main Road repair completed after 6 months',date:'Apr 28, 2025',views:'2.1K'},
+  {emoji:'🏥',tag:'சுகாதாரம் / Health',ta:'TVK ஏற்பாட்டில் இலவச மருத்துவ முகாம் இந்த சனிக்கிழமை',en:'Free medical camp organised by TVK this Saturday',date:'Apr 25, 2025',views:'3.4K'},
+  {emoji:'💡',tag:'மின்சாரம் / Power',ta:'வேளச்சேரி தெற்கு பகுதியில் புதிய LED தெரு விளக்கு அமைப்பு',en:'New LED street lights installed in South Velachery',date:'Apr 22, 2025',views:'756'},
+  {emoji:'📚',tag:'கல்வி / Education',ta:'TVK மாணவர் பிரிவு இலவச TNPSC பயிற்சி வகுப்பு தொடங்கியது',en:'TVK student wing begins free TNPSC coaching classes',date:'Apr 20, 2025',views:'5.1K'},
+];
+
+const sampleComplaints = [
+  {id:'TVK-C-001',name:'முருகேசன் கண்ணன்',ward:'வார்டு 174',category:'சாலை / Road',desc:'தரமணி லிங்க் சாலையில் பெரிய குழி இருக்கிறது. மழையில் பல வாகனங்கள் விழுந்தன. அவசர நடவடிக்கை தேவை.',phone:'98XX XXXX00',status:'pending',date:'May 4, 2025',files:['road_damage.jpg'],resolution:''},
+  {id:'TVK-C-002',name:'சரஸ்வதி ரமேஷ்',ward:'வார்டு 170',category:'குடிநீர் / Water',desc:'கடந்த 3 நாட்களாக குடிநீர் வராமல் உள்ளது. நாங்கள் கஷ்டத்தில் இருக்கிறோம்.',phone:'87XX XXXX22',status:'inprogress',date:'May 3, 2025',files:['water_issue.jpg','notice.pdf'],resolution:''},
+  {id:'TVK-C-003',name:'அர்ஜுன் வேலன்',ward:'வார்டு 176',category:'வெளிச்சம் / Street Light',desc:'கஸ்தூரிபாய் நகர் 3வது தெருவில் 5 தெரு விளக்குகள் கடந்த மாதமாக எரியவில்லை. இரவில் பெண்களுக்கு பயமாக உள்ளது.',phone:'76XX XXXX44',status:'resolved',date:'Apr 28, 2025',files:[],resolution:'விளக்கு பழுதுபார்ப்பு பணி முடிந்தது. 5 LED விளக்குகள் பொருத்தப்பட்டன. — TVK ward secretary'},
+];
+
+const reviewsData = [
+  {name:'கார்த்திக் சுந்தர்',rating:5,text:'TVK வேளச்சேரி அணி மிகவும் சிறப்பாக பணியாற்றுகிறது. புகார்களை விரைவாக தீர்க்கிறார்கள்.',date:'May 2025'},
+  {name:'Priya Lakshmi',rating:4,text:'Good initiative. The complaint resolution system is helpful. Wish more ward-level activities happen.',date:'Apr 2025'},
+  {name:'நாகராஜன் பிள்ளை',rating:5,text:'மெட்ரோ நிலையம் அருகில் உள்ள சாலை பழுது விரைந்து சரி செய்யப்பட்டது. நன்றி TVK!',date:'Apr 2025'},
+  {name:'Deepa R.',rating:4,text:'Medical camp was very helpful for our area residents. Please conduct more such events regularly.',date:'Mar 2025'},
+];
+
+const wardsData = [
+  {num:'170',name:'வேளச்சேரி மேல்',count:412,max:500},
+  {num:'171',name:'வேளச்சேரி கீழ்',count:389,max:500},
+  {num:'172',name:'தரமணி',count:356,max:500},
+  {num:'173',name:'பெரும்பாக்கம்',count:298,max:400},
+  {num:'174',name:'வேளச்சேரி வடக்கு',count:421,max:500},
+  {num:'175',name:'வேளச்சேரி தெற்கு',count:367,max:500},
+  {num:'176',name:'கஸ்தூரிபாய் நகர்',count:312,max:400},
+  {num:'177',name:'சோபனாபுரி',count:289,max:400},
+  {num:'178',name:'ஒழுகலூர்',count:334,max:400},
+  {num:'179',name:'ரமாபுரம்',count:276,max:400},
+  {num:'180',name:'கோட்டிவாக்கம்',count:445,max:500},
+  {num:'181',name:'பரங்கி மலை',count:318,max:400},
+];
+
+// Dynamic complaint store
+let allComplaints = [...sampleComplaints];
+
+// ============ RENDER ============
+function renderNews(){
+  const g = document.getElementById('newsGrid');
+  g.innerHTML = newsData.map(n=>`
+    <div class="news-card">
+      <div class="news-img">
+        <span style="font-size:52px">${n.emoji}</span>
+        <div class="news-tag">${n.tag}</div>
+      </div>
+      <div class="news-body">
+        <h3>${currentLang==='ta'?n.ta:n.en}</h3>
+        ${currentLang==='ta'?`<div class="en-title">${n.en}</div>`:''}
+        <div class="news-meta">
+          <div class="news-date">📅 ${n.date}</div>
+          <span>👁 ${n.views}</span>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+function renderComplaints(){
+  const el = document.getElementById('complaintsList');
+  const hint = document.getElementById('memberLoginHint');
+  hint.style.display = isLoggedIn ? 'none' : 'block';
+  updateStats();
+  el.innerHTML = allComplaints.map(c=>`
+    <div class="complaint-item">
+      <div class="ci-header" onclick="toggleComplaint('${c.id}')">
+        <div class="ci-left">
+          <div class="ci-avatar">📋</div>
+          <div class="ci-info">
+            <div class="ci-title">${c.id}: ${c.category} — ${c.ward}</div>
+            <div class="ci-meta">
+              <span>👤 ${c.name}</span>
+              <span>📅 ${c.date}</span>
+              <span>📍 ${c.ward}</span>
+            </div>
+          </div>
+        </div>
+        <div class="status-badge status-${c.status}">
+          ${c.status==='pending'?'⏳ நிலுவை / Pending':c.status==='inprogress'?'🔄 செயலில் / In Progress':'✅ தீர்க்கப்பட்டது / Resolved'}
+        </div>
+      </div>
+      <div class="ci-body" id="body-${c.id}">
+        <p class="ci-desc">${c.desc}</p>
+        ${c.files.length>0?`<div class="attachments">${c.files.map(f=>`<div class="att-chip">📎 ${f}</div>`).join('')}</div>`:''}
+        ${c.resolution?`<div class="resolution-note">✅ ${c.resolution}</div>`:''}
+        ${isLoggedIn && c.status!=='resolved'?`
+          <div class="member-actions">
+            <h4>TVK உறுப்பினர் நடவடிக்கை / Member Action</h4>
+            <div class="action-row">
+              <input class="act-note-input" id="note-${c.id}" placeholder="தீர்வு குறிப்பு / Resolution note..."/>
+              <button class="act-btn act-progress" onclick="updateStatus('${c.id}','inprogress')">🔄 செயல்படுத்து</button>
+              <button class="act-btn act-resolve" onclick="updateStatus('${c.id}','resolved')">✅ தீர்க்கப்பட்டது</button>
+            </div>
+          </div>`:''}
+      </div>
+    </div>`).join('');
+}
+
+function renderReviews(){
+  const g = document.getElementById('reviewsGrid');
+  const allRv = [...reviewsData, ...window._userReviews||[]];
+  g.innerHTML = allRv.map(r=>`
+    <div class="review-card">
+      <div class="rv-header">
+        <div class="rv-avatar">${r.name.charAt(0).toUpperCase()}</div>
+        <div>
+          <div class="rv-name">${r.name}</div>
+          <div class="rv-date">${r.date}</div>
+        </div>
+      </div>
+      <div class="stars">${[1,2,3,4,5].map(i=>`<span class="star${i<=r.rating?' filled':''}">★</span>`).join('')}</div>
+      <div class="rv-text">${r.text}</div>
+    </div>`).join('');
+}
+
+function renderMembers(){
+  const g = document.getElementById('membersGrid');
+  g.innerHTML = wardsData.map(w=>`
+    <div class="member-ward-card">
+      <div class="ward-num">${w.num}</div>
+      <div class="ward-name">${w.name}</div>
+      <div class="ward-count">👥 ${w.count.toLocaleString()} உறுப்பினர்கள்</div>
+      <div class="progress-bar"><div class="progress-fill" style="width:${Math.round(w.count/w.max*100)}%"></div></div>
+      <div style="font-size:10px;color:var(--gray);margin-top:4px">${Math.round(w.count/w.max*100)}% of target</div>
+    </div>`).join('');
+}
+
+function updateStats(){
+  const res = allComplaints.filter(c=>c.status==='resolved').length;
+  const pnd = allComplaints.filter(c=>c.status==='pending').length;
+  document.getElementById('resolvedCount').textContent = res;
+  document.getElementById('pendingCount').textContent = pnd;
+  document.getElementById('cBadge').textContent = allComplaints.length;
+}
+
+// ============ ACTIONS ============
+function showPage(id, btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  if(btn) btn.classList.add('active');
+  if(id==='news') renderNews();
+  if(id==='complaints') renderComplaints();
+  if(id==='reviews') renderReviews();
+  if(id==='members') renderMembers();
+}
+
+function toggleComplaint(id){
+  const b = document.getElementById('body-'+id);
+  b.classList.toggle('open');
+}
+
+function submitComplaint(){
+  const name = document.getElementById('cName').value.trim();
+  const phone = document.getElementById('cPhone').value.trim();
+  const desc = document.getElementById('cDesc').value.trim();
+  if(!name||!phone||!desc){alert('பெயர், தொலைபேசி, விவரம் தேவை / Name, phone and description required');return;}
+  const ward = document.getElementById('cWard').value||'அறியப்படாத வார்டு';
+  const cat = document.getElementById('cCategory').value||'மற்றவை / Others';
+  const newC = {
+    id:'TVK-C-'+(100+allComplaints.length+1),
+    name,phone,ward,category:cat,desc,
+    status:'pending',
+    date:new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}),
+    files:attachedFiles.map(f=>f.name),
+    resolution:''
+  };
+  
+  // Construct email details and trigger default mail client
+  const emailRecipient = 'sakthivel00017@gmail.com';
+  const mailSubject = `TVK Complaint: ${cat} - ${ward}`;
+  const mailBody = `New Complaint Registered:\n\n` +
+                   `ID: ${newC.id}\n` +
+                   `Name: ${name}\n` +
+                   `Phone: ${phone}\n` +
+                   `Ward: ${ward}\n` +
+                   `Category: ${cat}\n\n` +
+                   `Description:\n${desc}\n\n` +
+                   `Attached Files: ${newC.files.join(', ') || 'None'}`;
+  
+  window.location.href = `mailto:${emailRecipient}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+
+  allComplaints.unshift(newC);
+  document.getElementById('cName').value='';
+  document.getElementById('cPhone').value='';
+  document.getElementById('cDesc').value='';
+  document.getElementById('cWard').value='';
+  document.getElementById('cCategory').value='';
+  document.getElementById('fileList').innerHTML='';
+  attachedFiles=[];
+  const msg=document.getElementById('successMsg');
+  msg.style.display='block';
+  setTimeout(()=>msg.style.display='none',5000);
+  renderComplaints();
+  // animate number
+  animateMemberCount('totalMembers',4217,4217);
+}
+
+function updateStatus(id, status){
+  const note = document.getElementById('note-'+id)?.value||'';
+  const c = allComplaints.find(x=>x.id===id);
+  if(c){
+    c.status=status;
+    if(note) c.resolution=note+' — TVK Ward Member';
+    renderComplaints();
+  }
+}
+
+function submitReview(){
+  const name = document.getElementById('rvName').value.trim()||'அ익்கியல்பெயர்';
+  const text = document.getElementById('rvText').value.trim();
+  if(!text){alert('கருத்து தேவை / Comment required');return;}
+  window._userReviews = window._userReviews||[];
+  window._userReviews.unshift({name,rating:selectedStars||5,text,date:new Date().toLocaleDateString('en-IN',{month:'short',year:'numeric'})});
+  document.getElementById('rvName').value='';
+  document.getElementById('rvText').value='';
+  setStars(0);
+  renderReviews();
+}
+
+// ============ FILE UPLOAD ============
+function handleFiles(files){
+  for(let f of files){
+    if(!attachedFiles.find(x=>x.name===f.name)) attachedFiles.push(f);
+  }
+  renderFileList();
+}
+function renderFileList(){
+  const fl=document.getElementById('fileList');
+  fl.innerHTML=attachedFiles.map((f,i)=>`<div class="file-chip">📎 ${f.name} <button onclick="removeFile(${i})">×</button></div>`).join('');
+}
+function removeFile(i){attachedFiles.splice(i,1);renderFileList();}
+function handleDragOver(e){e.preventDefault();document.getElementById('dropZone').classList.add('dragover');}
+function handleDragLeave(){document.getElementById('dropZone').classList.remove('dragover');}
+function handleDrop(e){e.preventDefault();document.getElementById('dropZone').classList.remove('dragover');handleFiles(e.dataTransfer.files);}
+
+// ============ STARS ============
+function setStars(n){
+  selectedStars=n;
+  document.querySelectorAll('#starSelect span').forEach((s,i)=>s.classList.toggle('on',i<n));
+}
+
+// ============ LANGUAGE ============
+function setLang(lang){
+  currentLang=lang;
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelector(`.lang-btn[onclick="setLang('${lang}')"]`).classList.add('active');
+  document.querySelectorAll('[data-ta]').forEach(el=>{
+    el.innerHTML = lang==='ta' ? el.dataset.ta : el.dataset.en;
+  });
+  // re-render active page
+  const active = document.querySelector('.page.active');
+  if(active){
+    const id = active.id.replace('page-','');
+    if(id==='news') renderNews();
+  }
+}
+
+// ============ LOGIN ============
+function openLogin(){document.getElementById('loginModal').classList.add('open');}
+function closeLogin(){document.getElementById('loginModal').classList.remove('open');}
+function doLogin(){
+  const id=document.getElementById('loginId').value;
+  const pass=document.getElementById('loginPass').value;
+  if(id==='TVK-001'&&pass==='tvk2024'){
+    isLoggedIn=true;
+    closeLogin();
+    document.getElementById('memberStatus').innerHTML=`<span class="member-tag" onclick="doLogout()">✅ Ward Secretary • Logout</span>`;
+    renderComplaints();
+  } else {
+    document.getElementById('loginErr').style.display='block';
+  }
+}
+function doLogout(){
+  isLoggedIn=false;
+  document.getElementById('memberStatus').innerHTML=`<span onclick="openLogin()" style="cursor:pointer;color:var(--gold-bright);font-weight:600">🔐 உறுப்பினர் உள்நுழைவு | Member Login</span>`;
+  renderComplaints();
+}
+
+// ============ ANIMATE COUNTER ============
+function animateMemberCount(elId, from, to){
+  const el=document.getElementById(elId);
+  let start=null;
+  function step(ts){
+    if(!start)start=ts;
+    const p=Math.min((ts-start)/1500,1);
+    const val=Math.round(from+(to-from)*p);
+    el.textContent=val.toLocaleString('en-IN');
+    if(p<1)requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
+// ============ INIT ============
+window.addEventListener('load',()=>{
+  renderNews();
+  updateStats();
+  // animate hero number on load
+  setTimeout(()=>{
+    animateMemberCount('totalMembers',0,4217);
+    animateMemberCount('heroMembers',0,4217);
+    animateMemberCount('resolvedCount',0,allComplaints.filter(c=>c.status==='resolved').length);
+  },300);
+  // animate progress bars after delay
+  setTimeout(()=>{
+    document.querySelectorAll('.progress-fill').forEach(b=>{
+      const w=b.style.width;b.style.width='0';
+      setTimeout(()=>b.style.width=w,50);
+    });
+  },400);
+});
+
+// Close modal on outside click
+document.getElementById('loginModal').addEventListener('click',function(e){
+  if(e.target===this)closeLogin();
+});
+</script>
+</body>
+</html>
